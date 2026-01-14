@@ -1,10 +1,10 @@
 # SAP Jobs India - Nuxt 3 Application
 
-Enterprise-style Nuxt 3 application for India's leading SAP job portal platform.
+India's leading SAP job portal platform.
 
 ## Tech Stack
 
-- **Framework**: Nuxt 3
+- **Framework**: Nuxt 3 With VUE JS For Better SEO
 - **Language**: JavaScript (Composition API)
 - **Styling**: Tailwind CSS
 - **State Management**: Pinia
