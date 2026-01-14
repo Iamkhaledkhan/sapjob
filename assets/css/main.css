@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 rounded font-medium text-white transition-all;
+    background-color: hsl(227, 96%, 15%);
+    box-shadow: 0 4px 6px -1px rgba(2, 19, 73, 0.2);
+  }
+
+  .btn-primary:hover {
+    background-color: hsl(227, 96%, 20%);
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 rounded font-medium text-white transition-all;
+    background-color: hsl(214, 90%, 44%);
+    box-shadow: 0 4px 6px -1px rgba(11, 94, 215, 0.2);
+  }
+
+  .btn-secondary:hover {
+    background-color: hsl(214, 90%, 50%);
+  }
+
+  .btn-accent {
+    @apply px-6 py-3 rounded font-medium text-white transition-all;
+    background-color: hsl(170, 100%, 37%);
+    box-shadow: 0 4px 6px -1px rgba(0, 191, 166, 0.2);
+  }
+
+  .btn-accent:hover {
+    background-color: hsl(170, 100%, 42%);
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 rounded font-medium transition-all bg-transparent;
+    border: 1px solid hsl(227, 96%, 15%);
+    color: hsl(227, 96%, 15%);
+  }
+
+  .btn-outline:hover {
+    background-color: hsl(227, 96%, 15%);
+    @apply text-white;
+  }
+
+  .card-hover {
+    @apply bg-white rounded-xl transition-all duration-300;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-hover:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+  }
+}
